@@ -1,0 +1,89 @@
+STUDENT GRADE CALCULATOR - TEST CASES
+
+Test Case 1:
+Input:
+Student Name: Rimjhim
+Marks: 95
+Expected Output:
+Grade: A
+Message: Excellent! Outstanding performance!
+
+Test Case 2:
+Input:
+Student Name: Rahul
+Marks: 85
+Expected Output:
+Grade: B
+Message: Very Good! Keep it up!
+
+Test Case 3:
+Input:
+Student Name: Aman
+Marks: 75
+Expected Output:
+Grade: C
+Message: Good effort! You can do even better!
+
+Test Case 4:
+Input:
+Student Name: Neha
+Marks: 65
+Expected Output:
+Grade: D
+Message: Keep practising! You are improving!
+
+Test Case 5:
+Input:
+Student Name: Riya
+Marks: 45
+Expected Output:
+Grade: F
+Message: Don't give up! Learn and try again!
+
+Test Case 6:
+Input:
+Student Name: Priya
+Marks: 100
+Expected Output:
+Grade: A
+
+Test Case 7:
+Input:
+Student Name: Rahul
+Marks: 0
+Expected Output:
+Grade: F
+
+Test Case 8:
+Input:
+Student Name: Aman
+Marks: 105
+Expected Output:
+Invalid marks message and asks again.
+
+Test Case 9:
+Input:
+Student Name: Neha
+Marks: -10
+Expected Output:
+Invalid marks message and asks again.
+
+Test Case 10:
+Input:
+Student Name: Riya
+Marks: abc
+Expected Output:
+Non-numeric input error and asks again.
+
+Test Case 11:
+Input:
+Student Name: Empty
+Marks: 89.5
+Expected Output:
+Grade: B
+
+Test Case 12:
+Input:
+Student Name: (Empty)
+Expected Output:
+Name cannot be empty and asks again.
